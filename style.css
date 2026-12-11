@@ -1,0 +1,94 @@
+style.css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #102c24, #245c43);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #d5eadb;
+}
+
+main {
+    width: 90%;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #ffffff;
+    color: #24352c;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    flex: 1;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+.passo h2 {
+    color: #246b45;
+    margin-bottom: 20px;
+}
+
+.passo p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 8px;
+    background: #287b4b;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #164e30;
+    transform: scale(1.02);
+}
+
+.btn-reiniciar {
+    background: #b77b22;
+}
+
+.btn-reiniciar:hover {
+    background: #885816;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #d5eadb;
+}
